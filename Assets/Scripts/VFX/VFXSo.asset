@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9fa4d28f5acf7c41bd131e445414b91, type: 3}
+  m_Name: VFXSo
+  m_EditorClassIdentifier: Assembly-CSharp::VFXSo
+  blood: {fileID: 2332847601490874579, guid: 6c3790719bd42b84ea02275a7371f54d, type: 3}
+  ak47Muzzle: {fileID: 19800004, guid: 30b4cc2728d8cec499fad63ba93785a4, type: 3}
+  pistolMuzzle: {fileID: 19800000, guid: 8eaaa4f553116f44b8459bc24201c514, type: 3}
+  concreteImpact: {fileID: 19800002, guid: 99c73c92ac40473459640b165473206f, type: 3}
